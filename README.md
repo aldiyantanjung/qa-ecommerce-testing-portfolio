@@ -6,7 +6,7 @@
 
 ## 👋 About Me
 
-I'm a QA Lead with 5+ years of experience in software quality assurance, specialising in **manual testing**, **API testing**, and **test automation** for web applications. I hold a Master's degree in Information Technology from Universitas Indonesia, with a thesis focused on ISO 27001:2022 ISMS maturity auditing.
+I'm a QA professional with 6+ years in IT: 3 years as a full-stack developer and 3+ years in quality assurance. My focus is **manual testing**, **API testing**, and **test automation** for web applications. I hold a Master's degree in Information Technology from Universitas Indonesia, with a thesis focused on ISO 27001:2022 ISMS maturity auditing.
 
 I'm passionate about building reliable, maintainable test suites that actually catch bugs — not just pass pipelines.
 
@@ -20,8 +20,8 @@ I'm passionate about building reliable, maintainable test suites that actually c
 
 ```
 qa-ecommerce-testing-portfolio/
-├── manual-testing/           # Test cases & bug reports
-├── api-testing/              # Postman collections & API test documentation
+├── manual-testing/           # Test plan, test cases, and bug reports
+├── api-testing/              # Postman collection and API test documentation
 └── qa-automation-selenium/   # Selenium + TestNG automation framework (Java)
 ```
 
@@ -44,6 +44,7 @@ qa-ecommerce-testing-portfolio/
 - Implements **Page Object Model (POM)** design pattern
 - Covers: login positive & negative test cases on [The Internet (Herokuapp)](https://the-internet.herokuapp.com)
 - Uses **Explicit Wait** for stable, flake-resistant tests
+- Current suite: 2 automated login tests (positive and negative); manual and API documentation are the larger part of the portfolio
 
 ---
 
@@ -74,7 +75,7 @@ qa-ecommerce-testing-portfolio/
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/aldiyanmt97/qa-ecommerce-testing-portfolio.git
+git clone https://github.com/aldiyantanjung/qa-ecommerce-testing-portfolio.git
 cd qa-ecommerce-testing-portfolio/qa-automation-selenium
 ```
 
@@ -95,8 +96,7 @@ mvn test -Dtest=LoginTest
 
 ### Expected Output
 ```
-Total tests run: 2, Passes: 2, Failures: 0, Skips: 0
-```
+Total tests run: 2, Passes: 2, Failures: 0, Skips: 0```
 
 > ⚠️ Note: You may see a CDP version warning (`Unable to find CDP implementation matching 146`) — this is a known compatibility notice between Selenium 4.21 and newer Chrome builds. It does **not** affect test execution.
 
@@ -104,11 +104,15 @@ Total tests run: 2, Passes: 2, Failures: 0, Skips: 0
 
 ## 🗺️ Roadmap
 
-- [ ] Add more automation test scenarios (product search, cart, checkout)
+- [x] Manual test plan, test cases, and bug reports
+- [x] Postman API collection with positive/negative scenarios
+- [x] Selenium + TestNG Page Object Model login suite
+- [ ] Add more automation scenarios (product search, cart, checkout)
 - [ ] Integrate Extent Reports for HTML test reporting
 - [ ] Add CI/CD pipeline with GitHub Actions
 - [ ] Expand API testing with Newman CLI for automated Postman runs
 - [ ] Add cross-browser testing (Firefox, Edge)
+- [ ] Add a Playwright + Python suite for API/UI automation
 
 ---
 
