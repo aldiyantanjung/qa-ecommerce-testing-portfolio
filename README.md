@@ -35,16 +35,18 @@ qa-ecommerce-testing-portfolio/
 - Covers: user registration, login, product browsing, cart, checkout
 
 ### 🔌 API Testing
-- REST API validation using Postman
+- REST API validation using Postman against DummyJSON
 - Scenarios: GET user, POST create user, login (positive & negative)
 - Includes assertions on status codes, response body, and response time
 
 ### 🤖 Test Automation (Selenium)
 - Automated UI testing using **Selenium WebDriver 4.21** + **TestNG**
 - Implements **Page Object Model (POM)** design pattern
-- Covers: login positive & negative test cases on [The Internet (Herokuapp)](https://the-internet.herokuapp.com)
+- Covers SauceDemo login, validation, sorting, cart, and checkout flows
+- Current suite: **4 tests** (valid login, invalid login, sort A-Z, add to cart and checkout) — all passing
 - Uses **Explicit Wait** for stable, flake-resistant tests
-- Current suite: 2 automated login tests (positive and negative); manual and API documentation are the larger part of the portfolio
+- CI: GitHub Actions workflow `.github/workflows/selenium.yml`
+- Related Playwright suites: `saucedemo-ui-tests` (19 tests, 18 passed/1 xfail) and `saucedemo-ui-tests-v2` (clean suite, 18 passed/1 xfail); API: `api-test-automation-playwright` (14 passed)
 
 ---
 
@@ -96,7 +98,8 @@ mvn test -Dtest=LoginTest
 
 ### Expected Output
 ```
-Total tests run: 2, Passes: 2, Failures: 0, Skips: 0```
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+```
 
 > ⚠️ Note: You may see a CDP version warning (`Unable to find CDP implementation matching 146`) — this is a known compatibility notice between Selenium 4.21 and newer Chrome builds. It does **not** affect test execution.
 
@@ -105,14 +108,22 @@ Total tests run: 2, Passes: 2, Failures: 0, Skips: 0```
 ## 🗺️ Roadmap
 
 - [x] Manual test plan, test cases, and bug reports
-- [x] Postman API collection with positive/negative scenarios
-- [x] Selenium + TestNG Page Object Model login suite
-- [ ] Add more automation scenarios (product search, cart, checkout)
-- [ ] Integrate Extent Reports for HTML test reporting
-- [ ] Add CI/CD pipeline with GitHub Actions
-- [ ] Expand API testing with Newman CLI for automated Postman runs
+- [x] Postman API collection with positive/negative scenarios (DummyJSON)
+- [x] Selenium + TestNG Page Object Model suite on SauceDemo (4 tests)
+- [x] GitHub Actions CI for the Selenium suite
+- [x] Separate Playwright UI suites (`saucedemo-ui-tests`, `saucedemo-ui-tests-v2`) and Playwright API suite (`api-test-automation-playwright`)
+- [ ] Expand Selenium coverage (product detail, checkout validation edge cases)
+- [ ] Add Newman CLI for Postman collection runs
+- [ ] Add HTML/Extent reports for Selenium
 - [ ] Add cross-browser testing (Firefox, Edge)
-- [ ] Add a Playwright + Python suite for API/UI automation
+
+---
+
+## 🔗 Related repositories
+
+- [saucedemo-ui-tests](https://github.com/aldiyantanjung/saucedemo-ui-tests) — 19-test Playwright suite with demo video and CI
+- [saucedemo-ui-tests-v2](https://github.com/aldiyantanjung/saucedemo-ui-tests-v2) — clean suite with components/utils, demo mode, and CI
+- [api-test-automation-playwright](https://github.com/aldiyantanjung/api-test-automation-playwright) — 14-test Playwright API suite
 
 ---
 
