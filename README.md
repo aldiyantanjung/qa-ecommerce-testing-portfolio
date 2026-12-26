@@ -2,6 +2,9 @@
 
 > End-to-end QA portfolio covering manual testing, API testing, and Selenium test automation — built to demonstrate real-world quality assurance practices.
 
+[![Selenium CI](https://github.com/aldiyantanjung/qa-ecommerce-testing-portfolio/actions/workflows/selenium.yml/badge.svg)](https://github.com/aldiyantanjung/qa-ecommerce-testing-portfolio/actions/workflows/selenium.yml)
+![4 tests](https://img.shields.io/badge/tests-4%20passed-brightgreen)
+
 ---
 
 ## 👋 About Me
